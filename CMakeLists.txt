@@ -40,9 +40,6 @@ sfg_utils__add_component("vicon_bridge" "${PROJECT_NAME}::ViconBridge"
   PUBLIC
   rclcpp::rclcpp
   tf2_ros::tf2_ros
-  EXPORT_DEPENDENCIES
-  rclcpp
-  tf2_ros
 )
 
 if(BUILD_TESTING)
